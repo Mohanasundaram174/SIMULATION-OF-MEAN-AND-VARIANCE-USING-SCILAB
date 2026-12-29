@@ -22,7 +22,7 @@ mean and variance of the computed function values.
  Execute the code 
  If any Error, correct it in code and execute again 
  Verify the generated results
-# CALCULATION 
+# CALCULATION  
 
 
 # TABULATION 
