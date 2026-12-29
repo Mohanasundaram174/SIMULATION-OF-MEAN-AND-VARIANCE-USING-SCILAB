@@ -14,7 +14,7 @@ these sample points within the desired range.
 4. Compute Mean, Variance and Cross Correlation: Use Scilab's functions to calculate the 
 mean and variance of the computed function values. 
 5. Display Results: Output the computed mean variance and Cross Correlation 
-# PROCEDURE 
+# PROCEDUREs
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
  Type your code in New Editor 
